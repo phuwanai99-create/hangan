@@ -5,12 +5,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@500;600&family=Noto+Sans+Thai+Looped:wght@400;600;700&display=swap" rel="stylesheet">
 <script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1512);--soft:light-dark(#f6f1ec,#2a211c);--ink:light-dark(#2a1a12,#f6ebe3);--mut:light-dark(#6d5a4f,#c3afa2);--line:light-dark(#e6dcd4,#43362e);
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1512);--soft:light-dark(#f6f1ec,#2a211c);--ink:light-dark(#2a1a12,#f6ebe3);--mut:light-dark(#4a382e,#e0d1c6);--line:light-dark(#e6dcd4,#43362e);
 --jan:#c8400f;--janink:light-dark(#b23609,#ff9b6b);--leaf:light-dark(#1f6b35,#7ccf8e);--leafbg:light-dark(#e3f2df,#1f3a26);--sun:#ffc93c;--stage:light-dark(#f3d9c6,#120d0b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
-body{margin:0;background:var(--stage);color:var(--ink);font:17px/1.55 "Noto Sans Thai Looped","Noto Sans Thai",Sarabun,sans-serif;overflow:hidden}
+body{margin:0;background:var(--stage);color:var(--ink);font:18px/1.5 "Noto Sans Thai Looped","Noto Sans Thai",Sarabun,sans-serif;overflow:hidden}
 h1,h2,h3,.t{font-family:Mitr,"Noto Sans Thai",sans-serif;font-weight:500;line-height:1.3;margin:0;text-wrap:balance}
 p{margin:0}button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
@@ -18,24 +18,24 @@ p{margin:0}button,input,textarea,select{font:inherit;color:inherit}button{cursor
 .app{position:relative;height:100%;display:flex;flex-direction:column;background:var(--bg);overflow:hidden}
 .view{flex:1;overflow-y:auto;overflow-x:hidden}
 @media(min-width:860px){.stage{grid-template-columns:430px;align-items:center}.app{height:min(860px,calc(100% - 40px));border-radius:36px;border:9px solid #2a1a12}}
-.note{font-size:14px;color:var(--mut)}.side .note{color:var(--ink);margin-top:16px}
+.note{font-size:16px;color:var(--mut)}.side .note{color:var(--ink);margin-top:16px}
 nav{flex:none;display:grid;grid-template-columns:1fr 1fr 74px 1fr 1fr;border-top:1px solid var(--line);background:var(--bg);padding:4px 4px max(6px,env(safe-area-inset-bottom,0px))}
-nav button{background:none;border:0;min-height:56px;padding:4px 0;font-size:14px;color:var(--mut);display:grid;justify-items:center;align-content:center;gap:2px}
+nav button{background:none;border:0;min-height:56px;padding:4px 0;font-size:15px;color:var(--mut);display:grid;justify-items:center;align-content:center;gap:2px}
 nav svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 nav .on{color:var(--janink);font-weight:700}
 nav .add{color:var(--janink);font-weight:700}nav .add i{display:grid;place-items:center;width:52px;height:40px;border-radius:14px;background:var(--jan);color:#fff;margin-top:-14px}
 .hero{position:relative;background:var(--jan);color:#fff;overflow:hidden}
 .hero svg.sc{display:block;width:100%;height:auto}
 .hero .in{position:absolute;left:18px;right:18px;top:14px}
-.hero h1{font-size:29px}.hero .in p{font-size:15px;max-width:150px;line-height:1.4;margin-top:2px}
+.hero h1{font-size:29px}.hero .in p{font-size:16px;max-width:160px;line-height:1.4;margin-top:2px}
 .top{display:flex;align-items:center;gap:8px;padding:10px 12px;background:var(--jan);color:#fff;position:sticky;top:0;z-index:3}
 .top button{background:none;border:0;color:#fff;width:44px;height:44px;display:grid;place-items:center;flex:none}.top h2{font-size:20px}
 .pad{padding:16px}
 .free{display:flex;align-items:center;gap:12px;background:var(--leafbg);padding:12px 16px}
-.free div{flex:1}.free b{display:block;font-family:Mitr,sans-serif;font-weight:500}.free p{font-size:14px;color:var(--mut)}
+.free div{flex:1}.free b{display:block;font-family:Mitr,sans-serif;font-weight:500}.free p{font-size:16px;color:var(--mut)}
 .days{display:flex;gap:8px;overflow-x:auto;padding:14px 16px 6px;scrollbar-width:none}
-.days button{flex:none;width:64px;border:1.5px solid var(--line);background:var(--bg);border-radius:14px;padding:6px 0;line-height:1.3;font-size:14px;min-height:78px}
-.days b{display:block;font:500 22px/1.2 Mitr,sans-serif}.days span{color:var(--mut);font-size:13px}
+.days button{flex:none;width:64px;border:1.5px solid var(--line);background:var(--bg);border-radius:14px;padding:6px 0;line-height:1.3;font-size:15px;min-height:80px}
+.days b{display:block;font:500 22px/1.2 Mitr,sans-serif}.days span{color:var(--mut);font-size:15px}
 .days .on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.days .on span{color:inherit}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:8px 16px 4px;scrollbar-width:none}
 .chips button,.pick button{flex:none;border:1.5px solid var(--line);background:var(--bg);border-radius:99px;padding:6px 15px;min-height:44px}
@@ -43,10 +43,10 @@ nav .add{color:var(--janink);font-weight:700}nav .add i{display:grid;place-items
 .pick{display:flex;flex-wrap:wrap;gap:8px}
 .gh{padding:16px 16px 4px;font-size:18px}
 .job{display:grid;grid-template-columns:72px 1fr;gap:14px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:14px 16px}
-.pic{width:72px;height:72px;border-radius:16px;display:block}.job .t{font-size:18px}
-.pay{color:var(--leaf);font:500 19px/1.4 Mitr,sans-serif}.meta{color:var(--mut);font-size:15px}
+.pic{width:72px;height:72px;border-radius:16px;display:block}.job .t,.big h3{font-size:21px}
+.pay{color:var(--leaf);font:500 21px/1.4 Mitr,sans-serif}.meta{color:var(--mut);font-size:17px}.when{font-weight:700;font-size:18px}
 .bar{height:7px;border-radius:9px;background:var(--line);overflow:hidden;margin:6px 0 3px}.bar i{display:block;height:100%;background:var(--sun)}
-.tag{display:inline-block;border-radius:7px;padding:1px 9px;font-size:14px;background:var(--soft);font-weight:600}.tag.g{background:var(--leafbg);color:var(--leaf)}.tag.y{background:var(--sun);color:#2a1a12}
+.tag{display:inline-block;border-radius:7px;padding:2px 10px;font-size:16px;background:var(--soft);font-weight:600}.tag.g{background:var(--leafbg);color:var(--leaf)}.tag.y{background:var(--sun);color:#2a1a12}
 .btn{display:block;width:100%;min-height:54px;border:0;border-radius:15px;background:var(--jan);color:#fff;font:500 18px/1.3 Mitr,sans-serif;padding:10px 16px;text-align:center;text-decoration:none}
 .btn.leaf{background:#1f6b35}.btn.ghost{background:none;border:1.5px solid var(--line);color:var(--ink)}.btn.sm{width:auto;min-height:46px;font-size:16px}
 .stack{display:grid;gap:12px}.row{display:flex;gap:10px;align-items:center}.row>.btn{flex:1}.row>div{flex:1}
@@ -63,7 +63,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--jan)}
 .av{width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;font:500 20px Mitr,sans-serif;background:var(--leafbg);color:var(--leaf)}
 .line{list-style:none;margin:0;padding:0}.line li{position:relative;padding:0 0 14px 30px}.line li::before{content:"";position:absolute;left:3px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--line)}.line li.d::before{background:var(--jan)}.line li:not(:last-child)::after{content:"";position:absolute;left:9px;top:21px;bottom:-5px;width:2px;background:var(--line)}
 .toast{position:absolute;left:14px;right:14px;bottom:88px;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 16px;z-index:9}
-a{color:var(--janink)}.demo{border:1.5px dashed var(--mut);background:none;border-radius:14px;min-height:46px;width:100%;color:var(--mut);font-size:15px;padding:8px}
+a{color:var(--janink)}.demo{border:1.5px dashed var(--mut);background:none;border-radius:14px;min-height:46px;width:100%;color:var(--mut);font-size:17px;padding:8px}
 @media(prefers-reduced-motion:no-preference){.toast{animation:up .2s}@keyframes up{from{transform:translateY(16px)}}}
 .dots{display:flex;gap:8px;justify-content:center;padding:44px 0}.dots i{width:12px;height:12px;border-radius:50%;background:#06c755;animation:bo .6s ease-in-out infinite}.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}@keyframes bo{50%{transform:translateY(-16px)}}
 .busy{background:var(--bg)!important;color:var(--leaf)!important;border:2px solid #06c755!important;opacity:.85;pointer-events:none}
@@ -75,7 +75,7 @@ nav button{position:relative}.num{position:absolute;top:2px;left:calc(50% + 7px)
 </style></head><body>
 <div class="stage"><main class="app"><div class="view" id="v" tabindex="-1"></div><nav id="nav" aria-label="เมนูหลัก"></nav><div id="ts" role="status"></div></main></div>
 <script>{
-const APP_VER='1.2.1',API_URL='https://script.google.com/macros/s/AKfycbzWSpqlydOze-2kZeTPM52mJ_62PT4fwEaxyzm9jTGgJhnGcLpsxXf9GWf8Ma2q4DBFcA/exec',LIFF_ID='2013415073-yzvt00Bs',OA_ID='@631sgqrf';/* ว่าง = ใช้ใน Apps Script  หน้าเว็บใน LINE ใส่ค่าตอนรวมไฟล์ (build.sh) */
+const APP_VER='1.2.2',API_URL='https://script.google.com/macros/s/AKfycbzWSpqlydOze-2kZeTPM52mJ_62PT4fwEaxyzm9jTGgJhnGcLpsxXf9GWf8Ma2q4DBFcA/exec',LIFF_ID='2013415073-yzvt00Bs',OA_ID='@631sgqrf';/* ว่าง = ใช้ใน Apps Script  หน้าเว็บใน LINE ใส่ค่าตอนรวมไฟล์ (build.sh) */
 const $=i=>document.getElementById(i),V=$('v'),esc=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`),N=n=>Number(n).toLocaleString('en-US');
 const WD=['อาทิตย์','จันทร์','อังคาร','พุธ','พฤหัสฯ','ศุกร์','เสาร์'],WS=['อา.','จ.','อ.','พ.','พฤ.','ศ.','ส.'],MO=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
 let D=null;/* ข้อมูลจากระบบ */
@@ -128,14 +128,14 @@ const go=h=>{if((location.hash.slice(1)||'home')==h)draw();else location.hash=h}
 const top=t=>`<div class="top"><button data-a="back" aria-label="ย้อนกลับ"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h2>${t}</h2></div>`,bar=t=>`<div class="top" style="padding-left:18px"><h2>${t}</h2></div>`;
 const when=j=>j.d<0?'เริ่มแล้ว ถึง '+dn(j.d+j.len-1):dn(j.d)+(j.len>1?` ทำ ${j.len} วัน`:'');
 const myApp=id=>D.apps.find(a=>a.job.id==id),ph=p=>`<a class="btn leaf" href="tel:${esc(p)}">โทร ${esc(p)}</a>`;
-const card=j=>`<button class="job" data-go="job-${j.id}">${pic(j.p)}<div><div class="t">${esc(j.t)}</div><div class="pay">${pay(j)}</div><div class="meta">${when(j)} · ${esc(j.at)}</div>${j.k=='mach'?'':`<div class="bar"><i style="width:${Math.min(100,j.got/j.need*100)}%"></i></div><div class="meta">${j.got>=j.need?'ครบแล้ว ลงชื่อสำรองได้':`รับอีก ${j.need-j.got} คน จาก ${j.need} คน`}</div>`}${myApp(j.id)?'<span class="tag g">คุณอยู่ในงานนี้</span>':''}${j.own?'<span class="tag y">ประกาศของคุณ</span>':''}</div></button>`;
+const card=j=>`<button class="job" data-go="job-${j.id}">${pic(j.p)}<div><div class="t">${esc(j.t)}</div><div class="pay">${pay(j)}</div><div class="when">${when(j)}</div><div class="meta">${esc(j.at)}</div>${j.k=='mach'?'':`<div class="bar"><i style="width:${Math.min(100,j.got/j.need*100)}%"></i></div><div class="meta">${j.got>=j.need?'ครบแล้ว ลงชื่อสำรองได้':`รับอีก ${j.need-j.got} คน จาก ${j.need} คน`}</div>`}${myApp(j.id)?'<span class="tag g">คุณอยู่ในงานนี้</span>':''}${j.own?'<span class="tag y">ประกาศของคุณ</span>':''}</div></button>`;
 const scene=`<svg class="sc" viewBox="0 0 400 188" aria-hidden="true"><rect width="400" height="188" fill="#c8400f"/><circle cx="318" cy="62" r="38" fill="#ffc93c"/><path d="M0 134q90-26 200-8t200-10v72H0z" fill="#a5330a"/><path d="M0 152q120-22 400-4v40H0z" fill="#5a2a14"/><path d="M262 158q3-34-8-62M258 122q14-14 26-16M257 112q-14-12-24-12" stroke="#2f170c" stroke-width="6" fill="none" stroke-linecap="round"/>${[[232,96],[248,82],[266,90],[284,102],[256,100],[272,78],[236,84]].map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="${12+i%3*2}" fill="${i%2?'#ff8a4a':'#ff7030'}"/>`).join('')}${[16,42,66,92,118].map((x,i)=>`<g transform="translate(${x-16} ${124}) scale(1)">${cane(16,28+i%3*5,'#a8d06a')}</g>`).join('')}<g transform="translate(318 122) scale(1)">${PIC.trac[1].replace(/<path d="M0 54h64v10H0z"[^>]*>/,'')}</g></svg>`;
 const applied=a=>{const j=a.job;return a.s=='รับ'?`<div class="box g stack"><b>${a.go?'ยืนยันแล้วว่าไปแน่':'ผู้จ้างเลือกคุณแล้ว'}</b><span>ผู้จ้าง: ${esc(a.boss)}<br>จุดนัด: ${esc(j.at)} ${esc(j.time)}</span>${ph(a.phone)}${a.go?'':`<button class="btn" data-c="sure" data-id="${a.id}">ไปแน่นอน</button>`}</div>${j.live?`<button class="demo" data-c="cancel" data-id="${a.id}">ไปไม่ได้แล้ว แจ้งผู้จ้าง</button>`:''}`
 :a.s=='ชวน'?`<div class="box y stack"><b>มีคนชวนคุณไปทำงานนี้</b><div class="row"><button class="btn leaf sm" data-c="reply" data-id="${a.id}" data-ok="1">ตกลง ไป</button><button class="btn ghost sm" style="background:#fff;color:#2a1a12" data-c="reply" data-id="${a.id}">ไม่ว่าง</button></div></div>`
 :a.s=='ครบ'?'<div class="box">งานนี้ได้คนครบแล้ว ลองดูงานอื่นนะครับ</div>':a.s=='ปิด'?'<div class="box">ประกาศนี้ปิดแล้ว</div>'
 :`<div class="box"><b>ส่งชื่อแล้ว รอผู้จ้างเลือก</b><br>${a.proxy?'สมัครแทน '+esc(a.proxy):a.n>1?`ไปเป็นทีม ${a.n} คน`:'ไปเอง'}</div><button class="demo" data-c="cancel" data-id="${a.id}">ยกเลิกการสมัคร</button>`};
 const hire=j=>{const w=j.apps.filter(a=>a.s=='รอ'),r=j.apps.filter(a=>a.s=='รับ'),i=j.apps.filter(a=>a.s=='ชวน'),x=j.apps.filter(a=>a.s=='ไม่รับ'),who=a=>`<div class="row"><span class="av" aria-hidden="true">${esc((a.name.match(/[ก-ฮA-Za-z]/)||['ค'])[0])}</span><div><b>${esc(a.proxy?a.proxy+' (สมัครโดย '+a.name+')':a.name)}${a.n>1?` ทีม ${a.n} คน`:''}</b><div class="meta">${esc(a.moo)} · ${esc(a.rep)}</div></div></div>`;
-const fin=P?.fin==j.id;return `<div class="item stack"><div class="big">${pic(j.p)}<div><h3>${esc(j.t)}</h3><div class="meta">${when(j)} · ${pay(j)}</div><b>${j.status=='จบ'?'จบงานแล้ว':!j.live?'เลยวันงานแล้ว':`เลือกแล้ว ${j.got} จาก ${j.need} ${j.k=='mach'?'คัน':'คน'}`}</b></div></div>
+const fin=P?.fin==j.id;return `<div class="item stack"><div class="big">${pic(j.p)}<div><h3>${esc(j.t)}</h3><div class="when">${when(j)}</div><div class="pay">${pay(j)}</div><b>${j.status=='จบ'?'จบงานแล้ว':!j.live?'เลยวันงานแล้ว':`เลือกแล้ว ${j.got} จาก ${j.need} ${j.k=='mach'?'คัน':'คน'}`}</b></div></div>
 ${j.status=='จบ'?'':fin?`<div class="box stack"><b>ใครมาทำงานจริงบ้าง</b>${r.map(a=>`<label class="chk"><input type="checkbox" checked data-came="${a.id}"><span>${esc(a.proxy||a.name)}${a.n>1?` ทีม ${a.n} คน`:''}</span></label>`).join('')||'<p>งานนี้ยังไม่ได้เลือกใคร</p>'}<button class="btn" data-a="finish" data-id="${j.id}">บันทึกและจบงาน</button><button class="btn ghost" data-a="nofin">ยังไม่จบ</button></div>`:`
 ${w.map(a=>`<div class="box stack">${who(a)}<div class="row"><button class="btn leaf sm" data-c="choose" data-id="${a.id}" data-ok="1">รับ</button><button class="btn ghost sm" data-c="choose" data-id="${a.id}">ไม่รับ</button></div></div>`).join('')}
 ${r.map(a=>`<div class="box g stack">${who(a)}<span>${a.go?'ยืนยันแล้วว่าไปแน่':'รับแล้ว รอเขายืนยัน'}</span>${ph(a.phone)}</div>`).join('')}
