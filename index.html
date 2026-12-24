@@ -65,7 +65,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--jan)}
 .toast{position:absolute;left:14px;right:14px;bottom:88px;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 16px;z-index:9}
 a{color:var(--janink)}.demo{border:1.5px dashed var(--mut);background:none;border-radius:14px;min-height:46px;width:100%;color:var(--mut);font-size:15px;padding:8px}
 @media(prefers-reduced-motion:no-preference){.toast{animation:up .2s}@keyframes up{from{transform:translateY(16px)}}}
-.dots{display:flex;gap:8px;justify-content:center;padding:44px 0}.dots i{width:12px;height:12px;border-radius:50%;background:#06c755;animation:bo .6s infinite alternate}.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}@keyframes bo{to{transform:translateY(-16px)}}
+.dots{display:flex;gap:8px;justify-content:center;padding:44px 0}.dots i{width:12px;height:12px;border-radius:50%;background:#06c755;animation:bo .6s ease-in-out infinite}.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}@keyframes bo{50%{transform:translateY(-16px)}}
 .busy{background:var(--bg)!important;color:var(--leaf)!important;border:2px solid #06c755!important;opacity:.85;pointer-events:none}
 nav button{position:relative}.num{position:absolute;top:2px;left:calc(50% + 7px);min-width:21px;height:21px;border-radius:99px;background:var(--jan);color:#fff;font:700 13px/21px sans-serif;padding:0 5px}
 .chk{display:flex;gap:12px;align-items:flex-start;font-weight:400}.chk input{width:28px;height:28px;flex:none;accent-color:var(--jan)}
@@ -75,7 +75,7 @@ nav button{position:relative}.num{position:absolute;top:2px;left:calc(50% + 7px)
 </style></head><body>
 <div class="stage"><main class="app"><div class="view" id="v" tabindex="-1"></div><nav id="nav" aria-label="เมนูหลัก"></nav><div id="ts" role="status"></div></main></div>
 <script>{
-const APP_VER='1.2',API_URL='https://script.google.com/macros/s/AKfycbzWSpqlydOze-2kZeTPM52mJ_62PT4fwEaxyzm9jTGgJhnGcLpsxXf9GWf8Ma2q4DBFcA/exec',LIFF_ID='2013415073-yzvt00Bs',OA_ID='@631sgqrf';/* ว่าง = ใช้ใน Apps Script  หน้าเว็บใน LINE ใส่ค่าตอนรวมไฟล์ (build.sh) */
+const APP_VER='1.2.1',API_URL='https://script.google.com/macros/s/AKfycbzWSpqlydOze-2kZeTPM52mJ_62PT4fwEaxyzm9jTGgJhnGcLpsxXf9GWf8Ma2q4DBFcA/exec',LIFF_ID='2013415073-yzvt00Bs',OA_ID='@631sgqrf';/* ว่าง = ใช้ใน Apps Script  หน้าเว็บใน LINE ใส่ค่าตอนรวมไฟล์ (build.sh) */
 const $=i=>document.getElementById(i),V=$('v'),esc=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`),N=n=>Number(n).toLocaleString('en-US');
 const WD=['อาทิตย์','จันทร์','อังคาร','พุธ','พฤหัสฯ','ศุกร์','เสาร์'],WS=['อา.','จ.','อ.','พ.','พฤ.','ศ.','ส.'],MO=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
 let D=null;/* ข้อมูลจากระบบ */
